@@ -1,0 +1,96 @@
+/*!* 全局样式重置 *!*/
+/** {*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*    box-sizing: border-box;*/
+/*}*/
+
+/*body {*/
+/*    font-family: "Microsoft Yahei", sans-serif;*/
+/*    background-color: #f5f5f5;*/
+/*}*/
+
+/*!* 头部样式 *!*/
+/*.header {*/
+/*    background-color: #2c3e50;*/
+/*    color: white;*/
+/*    padding: 20px 0;*/
+/*    margin-bottom: 20px;*/
+/*}*/
+
+/*.header h1 a {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    font-size: 24px;*/
+/*}*/
+
+/*.header .red {*/
+/*    color: #e74c3c;*/
+/*}*/
+
+/*.links {*/
+/*    text-align: right;*/
+/*    margin-top: 20px;*/
+/*}*/
+
+/*!* 左侧菜单样式 *!*/
+/*.nav-list {*/
+/*    background-color: white;*/
+/*    border-radius: 4px;*/
+/*    box-shadow: 0 1px 3px rgba(0,0,0,0.1);*/
+/*}*/
+
+/*.nav-header {*/
+/*    font-size: 16px;*/
+/*    font-weight: bold;*/
+/*    padding: 10px 15px;*/
+/*    background-color: #ecf0f1;*/
+/*}*/
+
+/*!* 书籍区域样式 *!*/
+/*#book {*/
+/*    background-color: white;*/
+/*    padding: 20px;*/
+/*    border-radius: 4px;*/
+/*    box-shadow: 0 1px 3px rgba(0,0,0,0.1);*/
+/*    min-height: 400px;*/
+/*}*/
+
+/* 头部整体样式 */
+.header {
+    background-color: #f5f5f5; /* 浅灰色背景 */
+    border-bottom: 2px solid red; /* 红色分隔线 */
+    padding: 15px 0;
+}
+
+/* 标题部分 */
+.header .login h1 {
+    font-size: 24px;
+    margin: 0;
+    text-align: center; /* 标题居中 */
+}
+
+.header .login h1 a {
+    color: #333;
+    text-decoration: none;
+}
+
+.header .red {
+    color: red; /* 那个小红点变红 */
+}
+
+/* 登录注册链接部分 */
+.header .links {
+    text-align: right; /* 让登录注册靠右 */
+    line-height: 40px; /* 让文字垂直居中 */
+}
+
+.header .links a {
+    color: red; /* 登录注册文字红色 */
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.header .links a:hover {
+    text-decoration: underline;
+}
